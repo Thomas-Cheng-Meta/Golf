@@ -1,0 +1,27 @@
+# Core dependencies
+numpy>=1.24.0
+opencv-python>=4.8.0
+Pillow>=10.0.0
+torch>=2.1.0
+torchvision>=0.16.0
+
+# Depth estimation (MiDaS open-source fallback)
+timm>=0.9.0
+
+# Golf flag detection
+# ultralytics>=8.0.0  # Uncomment for YOLOv8-based detection
+
+# Voice output
+pyttsx3>=2.90
+
+# Visualization
+matplotlib>=3.7.0
+
+# Ray-Ban Meta Smartglasses SDK (internal)
+# Install separately via:
+#   cd ~/fbsource/arvr/libraries/externaldeviceinterface/integration/python
+#   ./install.sh
+# pyaudio>=0.2.13  # For audio streaming from glasses
+
+# Optional: HTTP server for companion app mode
+flask>=3.0.0

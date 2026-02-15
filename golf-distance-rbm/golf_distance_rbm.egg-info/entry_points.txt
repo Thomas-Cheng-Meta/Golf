@@ -1,0 +1,3 @@
+[console_scripts]
+golf-distance = golf_distance_rbm.main:main
+golf-distance-server = golf_distance_rbm.server:main
